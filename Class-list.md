@@ -4,7 +4,7 @@ Object wrapper contains the next classes:
 * [TSession class](https://github.com/isemenkov/libpascurl/wiki/TSession-class) which present cURL session to assign request params.
   * TLinkedList class
   * TErrorStack class
-  * TOptionsProperty class
+  * [TOptionsProperty class](https://github.com/isemenkov/libpascurl/wiki/TOptionsProperty)
   * TProtocolProperty class
   * TTCPProperty class
   * TDNSProperty class
