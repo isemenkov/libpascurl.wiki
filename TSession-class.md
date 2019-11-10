@@ -1,5 +1,3 @@
-TSession
-========
 Class peresent cURL session to assign request params.
 
 ### Constructor
