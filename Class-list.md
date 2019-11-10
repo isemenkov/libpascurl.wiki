@@ -1,5 +1,3 @@
-Class list
-==========
 Object wrapper contains the next classes:
 * [TSession class](https://github.com/isemenkov/libpascurl/wiki/TSession-class) which present cURL session to assign request params.
   * TLinkedList class
