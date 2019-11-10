@@ -3,7 +3,7 @@ Object wrapper contains the next classes:
   * TLinkedList class
   * TErrorStack class
   * [TOptionsProperty class](https://github.com/isemenkov/libpascurl/wiki/TOptionsProperty)
-  * TProtocolProperty class
+  * [TProtocolProperty class](https://github.com/isemenkov/libpascurl/wiki/TProtocolProperty)
   * TTCPProperty class
   * TDNSProperty class
   * [TSecurityProperty class](https://github.com/isemenkov/libpascurl/wiki/TSecurityProperty)
