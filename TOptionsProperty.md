@@ -1,7 +1,7 @@
 TOptions property class.
 
 ### Types
-##### TIPResolve
+#### TIPResolve
 Allows an application to select what kind of IP addresses to use when resolving host names. This is only interesting when using host names that resolve addresses using more than one version of IP.
 ```pascal
 type
