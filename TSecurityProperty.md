@@ -1,7 +1,7 @@
 TSecurity property class.
 
 ### Types
-##### TAuthMethod
+#### TAuthMethod
 ```pascal
 public type
   TAuthMethod = (
@@ -61,7 +61,7 @@ This is sets all bits except Basic and thus makes libcurl pick any it finds suit
     AUTH_ANYSAFE
   );
 ```
-##### TAuthMethods
+#### TAuthMethods
 ```pascal
 public type
   TAuthMethods = set of TAuthMethod;
