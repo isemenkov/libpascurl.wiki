@@ -1,5 +1,3 @@
-TOptionsProperty
-================
 TOptions property class.
 
 ### Constructor
@@ -19,3 +17,20 @@ If this option is set and libcurl has been built with the standard name resolver
  Setting NoSignal to TRUE makes libcurl NOT ask the system to ignore SIGPIPE signals, which otherwise are sent by the system when trying to send data to a socket which is closed in the other end. libcurl makes an effort to never cause such SIGPIPEs to trigger, but some operating systems have no way to avoid them and even on those that have there are some corner cases when they may still happen, contrary to our desire. In addition, using CURLAUTH_NTLM_WB authentication could cause a SIGCHLD signal to be raised.
 ```pascal
 public property NoSignal : Boolean default False; { Access : WriteOnly }
+```
+
+##### AddressScope
+Set scope id for IPv6 addresses.
+
+Pass a long specifying the scope id value to use when connecting to IPv6 addresses.
+```pascal
+public property AddressScope : Longint default 0; { Access : WriteOnly }
+```
+
+##### InterfaceName
+Source interface for outgoing trafic.
+
+This sets the interface name to use as outgoing network interface. The name can be an interface name, an IP address, or a host name. If the parameter starts with "if!" then it is treated as only as interface name and no attempt will ever be named to do treat it as an IP address or to do name resolution on it. If the parameter starts with "host!" it is treated as either an IP address or a hostname. Hostnames are resolved synchronously. Using the if! format is highly recommended when using the multi interfaces to avoid allowing the code to block.
+```pascal
+public property InterfaceName : string; { Access : WriteOnly }
+```
