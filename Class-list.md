@@ -6,7 +6,7 @@ Object wrapper contains the next classes:
   * TProtocolProperty class
   * TTCPProperty class
   * TDNSProperty class
-  * TSecurityProperty class
+  * [TSecurityProperty class](https://github.com/isemenkov/libpascurl/wiki/TSecurityProperty)
   * TProxyProperty class
     * TSOCKS5Property class
     * TProxySecurityProperty class 
