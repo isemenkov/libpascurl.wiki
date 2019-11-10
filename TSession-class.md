@@ -4,20 +4,17 @@ Class peresent cURL session to assign request params.
 
 ### Constructor
 
+Create a new session class.
 ```pascal
-constructor Create;
+public constructor Create;
 ```
-Create a new session.
 
 ### Properties
 ##### Opened
 Check if session opened and correctly.
 ```pascal
-property Opened : Boolean;
+public property Opened : Boolean; { Access : ReadOnly }
 ```
-Access|
-------|
-ReadOnly|
 
 ##### Url
 The parameter should be a string which must be URL-encoded in the following format: scheme://host:port/path libcurl doesn't validate the syntax or use this variable until the transfer is issued.
@@ -48,8 +45,24 @@ It is also possible to specify the user name, password and any supported login o
 
 [smtp://user:password;options@mail.example.com]
 ```pascal
-property Url : string;
+public property Url : string; { Access : WriteOnly }
 ```
-Access|
-------|
-WriteOnly|
+##### Port
+Set local port number to use for socket. This sets the local port number of the socket used for the connection. 0, disabled - use whatever the system thinks is fine.
+```pascal
+public property Port : Word; { Access : WriteOnly }
+```
+
+##### PortRange
+Number of additional local ports to try.
+
+Pass a long. The range argument is the number of attempts libcurl will make to find a working local port number. It starts with the given LocalPort and adds one to the number for each retry. Setting this option to 1 or below will make libcurl do only one try for the exact port number. Port numbers by nature are scarce resources that will be busy at times so setting this value to something too low might cause unnecessary connection setup failures.
+```pascal
+public property PortRange : Longint default 1; { Access : WriteOnly }
+```
+
+##### ErrorStack
+Stack which contains all curl_easy_setopt function errors.
+```pascal
+public property ErrorStack : TErrorStack; { Access : ReadWrite }
+```
