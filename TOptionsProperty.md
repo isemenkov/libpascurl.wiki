@@ -1,5 +1,29 @@
 TOptions property class.
 
+### Types
+##### TIPResolve
+Allows an application to select what kind of IP addresses to use when resolving host names. This is only interesting when using host names that resolve addresses using more than one version of IP.
+```pascal
+type
+  TIPResolve = (
+```
+##### IPRESOLVE_WHATEVER
+Default, resolves addresses to all IP versions that your system allows.
+```pascal
+    IPRESOLVE_WHATEVER,
+```
+##### IPRESOLVE_V4
+Resolve to IPv4 addresses.
+```pascal
+    IPRESOLVE_V4, 
+```
+##### IPRESOLVE_V6
+Resolve to IPv6 addresses.
+```pascal
+    IPRESOLVE_V6
+  );
+```
+
 ### Constructor
 Create new TOptionsProperty class.
 ```pascal
