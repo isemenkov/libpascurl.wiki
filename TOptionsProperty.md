@@ -34,3 +34,37 @@ This sets the interface name to use as outgoing network interface. The name can 
 ```pascal
 public property InterfaceName : string; { Access : WriteOnly }
 ```
+
+##### UnixSocketPath
+Set UNIX domain socket.
+
+Enables the use of Unix domain sockets as connection endpoint and sets the path to path. If path is '' (empty string), then Unix domain sockets are disabled.
+
+When enabled, curl will connect to the Unix domain socket instead of establishing a TCP connection to a host. Since no TCP connection is created, curl does not need to resolve the DNS hostname in the URL. The maximum path length on Cygwin, Linux and Solaris is 107. On other platforms it might be even less.
+```pascal
+public property UnixSocketPath : string; { Access : WriteOnly }
+```
+
+##### AbstractUnixSocketPath
+Set an abstract Unix domain socket.
+
+Enables the use of an abstract Unix domain socket instead of establishing a TCP connection to a host.
+```pascal
+public property AbstractUnixSocketPath : string; { Access : WriteOnly }
+```
+
+##### BufferSize
+Set preffered receive buffer size.
+
+Specifying your preferred size for the receive buffer in libcurl. The main point of this would be that the write callback gets called more often and with smaller chunks. Secondly, for some protocols, there's a benefit of having a larger buffer for performance. The minimum buffer size allowed to be set is 1024 bytes.
+```pascal
+public property BufferSize : TDataSize; { Access : WriteOnly }
+```
+
+##### FailOnError
+Request failure on HTTP response >= 400.
+
+Tells the library to fail the request if the HTTP code returned is equal to or larger than 400. The default action would be to return the page normally, ignoring that code. 
+```pascal
+public property FailOnError : Boolean default False; { Access : WriteOnly }
+``` 
